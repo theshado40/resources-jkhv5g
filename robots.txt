@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://theshado40.github.io/resources-jkhv5g/sitemap.xml
